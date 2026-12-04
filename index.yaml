@@ -32459,6 +32459,18 @@ entries:
     version: 1.57.0
   image-rewriter:
   - apiVersion: v2
+    created: "2026-12-04T19:16:22.55206196Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for image-rewriter
+    digest: 95db51456cc84d5c4a7f6d71f0e76be9346d5afaf34a3d4934c0e10f072d1606
+    name: image-rewriter
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/image-rewriter-0.13.0/image-rewriter-0.13.0.tgz
+    version: 0.13.0
+  - apiVersion: v2
     created: "2026-10-30T19:30:09.43761384Z"
     dependencies:
     - condition: controller.enabled
@@ -48647,4 +48659,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-01T21:26:26.12647054Z"
+generated: "2026-12-04T19:16:22.580089383Z"
