@@ -47435,6 +47435,18 @@ entries:
     version: 0.1.0
   shoot-networking-problemdetector:
   - apiVersion: v2
+    created: "2026-12-09T00:50:18.932181683Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for shoot-networking-problemdetector
+    digest: 12347ef45b7a55e65706474e1dee0dacb26365a0a11766a38ea6b91dbe0d2743
+    name: shoot-networking-problemdetector
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/shoot-networking-problemdetector-0.35.0/shoot-networking-problemdetector-0.35.0.tgz
+    version: 0.35.0
+  - apiVersion: v2
     created: "2026-10-19T15:44:28.149448261Z"
     dependencies:
     - condition: controller.enabled
@@ -48720,4 +48732,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T02:16:02.575486407Z"
+generated: "2026-12-09T00:50:18.948196034Z"
