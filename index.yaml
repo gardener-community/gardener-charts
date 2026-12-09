@@ -32677,6 +32677,18 @@ entries:
     version: 0.1.0
   networking-calico:
   - apiVersion: v2
+    created: "2026-12-09T12:55:30.327192502Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for networking-calico
+    digest: f0e9ca4a2e696f3bf34a516d43b15e520b3794b296e0866c07689090291e6999
+    name: networking-calico
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/networking-calico-1.62.0/networking-calico-1.62.0.tgz
+    version: 1.62.0
+  - apiVersion: v2
     created: "2026-11-16T11:38:11.797873155Z"
     dependencies:
     - condition: controller.enabled
@@ -48732,4 +48744,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T00:50:18.948196034Z"
+generated: "2026-12-09T12:55:30.355335593Z"
