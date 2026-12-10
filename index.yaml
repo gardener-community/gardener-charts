@@ -13676,6 +13676,21 @@ entries:
     version: 4.0.0
   external-dns-management:
   - apiVersion: v2
+    created: "2026-12-10T04:17:38.850052188Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    - condition: external-dns-management.enabled
+      name: external-dns-management
+      repository: ""
+    description: A helmchart for external-dns-management
+    digest: f606c9503834cd6d4bdd3a2e237dae7458e3f55ffec5cb33aeb278181f8b9563
+    name: external-dns-management
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/external-dns-management-0.56.0/external-dns-management-0.56.0.tgz
+    version: 0.56.0
+  - apiVersion: v2
     created: "2026-11-09T17:38:40.268723187Z"
     dependencies:
     - condition: controller.enabled
@@ -43785,6 +43800,18 @@ entries:
     version: 0.0.1
   runtime-gvisor:
   - apiVersion: v2
+    created: "2026-12-10T04:17:39.070963963Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for runtime-gvisor
+    digest: c824b980d743be308efdf8449f128104a4fb791ee54a74aadf25a90627180118
+    name: runtime-gvisor
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/runtime-gvisor-0.52.0/runtime-gvisor-0.52.0.tgz
+    version: 0.52.0
+  - apiVersion: v2
     created: "2026-11-11T15:25:26.097520986Z"
     dependencies:
     - condition: controller.enabled
@@ -48744,4 +48771,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T12:55:30.355335593Z"
+generated: "2026-12-10T04:17:39.096449339Z"
