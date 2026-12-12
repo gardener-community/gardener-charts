@@ -9051,6 +9051,15 @@ entries:
   cert-management:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-12T04:19:44.148930356Z"
+    description: A Helm chart for the cert-management component
+    digest: a48b67deea5e58fe13d6127fe12601a8c821975f4ec41bd92c5a2edd4c77e1d1
+    name: cert-management
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/cert-management-0.30.0/cert-management-0.30.0.tgz
+    version: 0.30.0
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-11-06T11:03:57.412548782Z"
     description: A Helm chart for the cert-management component
     digest: ddfebb4ea75c000e97c5874fae6ce948773e90ad176967682fba7435e95852ec
@@ -48795,4 +48804,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T19:50:27.498039066Z"
+generated: "2026-12-12T04:19:44.174695132Z"
