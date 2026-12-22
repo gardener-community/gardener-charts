@@ -14,6 +14,18 @@ entries:
     - https://github.com/gardener-community/gardener-charts/releases/download/acl-2.0.0/acl-2.0.0.tgz
     version: 2.0.0
   - apiVersion: v2
+    created: "2026-12-22T09:06:47.542448819Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for acl
+    digest: c8636fe551dccd4f90b98b76473aa7abbb221a4a1b37c5cef1018be9f09cac7d
+    name: acl
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/acl-1.23.0/acl-1.23.0.tgz
+    version: 1.23.0
+  - apiVersion: v2
     created: "2026-12-08T02:16:01.307294269Z"
     dependencies:
     - condition: controller.enabled
@@ -361,6 +373,15 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-22T09:06:47.791830775Z"
+    description: A Helm chart for acl-seed
+    digest: 50f85e47cc44faa6bffbd9c10fc2950661564665c883d18dc8c1661cc65c6f56
+    name: acl-seed
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/acl-seed-1.23.0/acl-seed-1.23.0.tgz
+    version: 1.23.0
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-12-08T02:16:01.571777651Z"
     description: A Helm chart for acl-seed
     digest: e46ce82952f6b04683546c1c6c3818b550919b32989fc99e1f8441ac9f7881e4
@@ -624,6 +645,16 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-22T09:06:48.003956606Z"
+    description: A Helm chart to deploy the gardener-extension-admission-acl application
+      related resources
+    digest: 11711c55596c44769941d460df8f2c1869ec6e7a1d4f47540966436af88da596
+    name: admission-acl-application
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/admission-acl-application-1.23.0/admission-acl-application-1.23.0.tgz
+    version: 1.23.0
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-12-08T02:16:01.860968659Z"
     description: A Helm chart to deploy the gardener-extension-admission-acl application
       related resources
@@ -883,6 +914,16 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/admission-acl-runtime-2.0.0/admission-acl-runtime-2.0.0.tgz
     version: 2.0.0
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-22T09:06:48.292923556Z"
+    description: A Helm chart to deploy the gardener-extension-admission-acl runtime
+      related resources
+    digest: f772dbe4a61596b9fffd82d3a6f3b5a0a06becce6983a96e38ce0cfb4a09d271
+    name: admission-acl-runtime
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/admission-acl-runtime-1.23.0/admission-acl-runtime-1.23.0.tgz
+    version: 1.23.0
   - apiVersion: v2
     appVersion: "1.0"
     created: "2026-12-08T02:16:02.064586375Z"
@@ -23948,6 +23989,16 @@ entries:
     - https://github.com/gardener-community/gardener-charts/releases/download/gardener-operator-1.156.0/gardener-operator-1.156.0.tgz
     version: 1.156.0
   - apiVersion: v2
+    created: "2026-12-22T09:06:48.580174282Z"
+    description: A Helm chart to deploy the Gardener Operator
+    digest: c794f7aa3e0191f5bacf1e698bcc7f620ab162c1d23ec901f1939c17c9e8f316
+    name: gardener-operator
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardener-operator-1.155.3/gardener-operator-1.155.3.tgz
+    version: 1.155.3
+  - apiVersion: v2
     created: "2026-11-20T21:15:53.313189632Z"
     description: A Helm chart to deploy the Gardener Operator
     digest: 5617060b9a40adf80f4b0c1e4a0954d123e35e33d351a042b8b1b6acbc151859
@@ -27450,6 +27501,16 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/gardenlet-1.156.0/gardenlet-1.156.0.tgz
     version: 1.156.0
+  - apiVersion: v2
+    created: "2026-12-22T09:06:48.834875212Z"
+    description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
+    digest: d6082fd510c10d201035413c658a39a5e2d68d15c1271438f7e94ac692b89d61
+    name: gardenlet
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardenlet-1.155.3/gardenlet-1.155.3.tgz
+    version: 1.155.3
   - apiVersion: v2
     created: "2026-11-20T21:15:53.752595743Z"
     description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
@@ -48864,4 +48925,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T16:22:43.712772886Z"
+generated: "2026-12-22T09:06:48.851551925Z"
