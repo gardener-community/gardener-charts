@@ -6950,6 +6950,15 @@ entries:
     version: 1.37.1
   admission-registry-cache-application:
   - apiVersion: v2
+    created: "2026-12-22T22:08:45.899516358Z"
+    description: A Helm chart to deploy the gardener-extension-registry-cache-admission
+      application related resources
+    digest: 036019b5681824bd84638d15502476f253530c4c3ac6d69803bf8de376e23b3a
+    name: admission-registry-cache-application
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/admission-registry-cache-application-0.26.0/admission-registry-cache-application-0.26.0.tgz
+    version: 0.26.0
+  - apiVersion: v2
     created: "2026-10-28T09:51:25.694976098Z"
     description: A Helm chart to deploy the gardener-extension-registry-cache-admission
       application related resources
@@ -7256,6 +7265,15 @@ entries:
     - https://github.com/gardener-community/gardener-charts/releases/download/admission-registry-cache-application-0.2.0/admission-registry-cache-application-0.2.0.tgz
     version: 0.2.0
   admission-registry-cache-runtime:
+  - apiVersion: v2
+    created: "2026-12-22T22:08:46.145691181Z"
+    description: A Helm chart to deploy the gardener-extension-registry-cache-admission
+      runtime related resources
+    digest: 15b275e3e44a99f1a8845d08d5f45465e41c4062401f967ebfa5b6bbe9048a34
+    name: admission-registry-cache-runtime
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/admission-registry-cache-runtime-0.26.0/admission-registry-cache-runtime-0.26.0.tgz
+    version: 0.26.0
   - apiVersion: v2
     created: "2026-10-28T09:51:25.990868931Z"
     description: A Helm chart to deploy the gardener-extension-registry-cache-admission
@@ -43541,6 +43559,18 @@ entries:
     version: 1.24.1
   registry-cache:
   - apiVersion: v2
+    created: "2026-12-22T22:08:46.346962962Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for registry-cache
+    digest: 4ce122e521eb744e08629533eefcad5566254f87c85a1444b63a3fd09208c6e8
+    name: registry-cache
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/registry-cache-0.26.0/registry-cache-0.26.0.tgz
+    version: 0.26.0
+  - apiVersion: v2
     created: "2026-10-28T09:51:26.403007975Z"
     dependencies:
     - condition: controller.enabled
@@ -48957,4 +48987,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T16:57:30.058599366Z"
+generated: "2026-12-22T22:08:46.369502533Z"
