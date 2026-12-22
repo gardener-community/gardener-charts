@@ -23979,6 +23979,16 @@ entries:
     version: 0.7.0
   gardener-operator:
   - apiVersion: v2
+    created: "2026-12-22T16:57:29.651380862Z"
+    description: A Helm chart to deploy the Gardener Operator
+    digest: 0c7f868d0a2b57812c2a1a0d25f1457b8614dac37d7c1bbb74c9fa4b2f8f5f27
+    name: gardener-operator
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardener-operator-1.156.1/gardener-operator-1.156.1.tgz
+    version: 1.156.1
+  - apiVersion: v2
     created: "2026-12-08T02:16:02.335219157Z"
     description: A Helm chart to deploy the Gardener Operator
     digest: bbbddb20854435fca974a2ae5062e0cc69d61cd130608d0481aa59607fdc9fb3
@@ -27491,6 +27501,16 @@ entries:
     - https://github.com/gardener-community/gardener-charts/releases/download/gardener-webterminal-0.0.1/gardener-webterminal-0.0.1.tgz
     version: 0.0.1
   gardenlet:
+  - apiVersion: v2
+    created: "2026-12-22T16:57:29.819420559Z"
+    description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
+    digest: ef054f941f68a8590792df6e254899c22df66d0d220783ca9a9c68a54f5002d9
+    name: gardenlet
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardenlet-1.156.1/gardenlet-1.156.1.tgz
+    version: 1.156.1
   - apiVersion: v2
     created: "2026-12-08T02:16:02.550369592Z"
     description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
@@ -44603,6 +44623,18 @@ entries:
     version: 0.1.0
   shoot-cert-service:
   - apiVersion: v2
+    created: "2026-12-22T16:57:30.035063354Z"
+    dependencies:
+    - condition: controller.enabled
+      name: controller
+      repository: ""
+    description: A helmchart for shoot-cert-service
+    digest: b9ede0adf9d9b3deda6245136d9d8d3ab137a831ebc8c5ed1a6785ac684f179e
+    name: shoot-cert-service
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/shoot-cert-service-1.68.0/shoot-cert-service-1.68.0.tgz
+    version: 1.68.0
+  - apiVersion: v2
     created: "2026-11-09T17:38:40.420635193Z"
     dependencies:
     - condition: controller.enabled
@@ -48925,4 +48957,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T09:06:48.851551925Z"
+generated: "2026-12-22T16:57:30.058599366Z"
