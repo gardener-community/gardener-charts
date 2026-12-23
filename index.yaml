@@ -24017,6 +24017,16 @@ entries:
     - https://github.com/gardener-community/gardener-charts/releases/download/gardener-operator-1.156.0/gardener-operator-1.156.0.tgz
     version: 1.156.0
   - apiVersion: v2
+    created: "2026-12-23T10:21:38.067279398Z"
+    description: A Helm chart to deploy the Gardener Operator
+    digest: a24f585e8618ef8dd6e1abe8f9f3c3345b6fd4ec450fb8fc9cd135b881e26389
+    name: gardener-operator
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardener-operator-1.155.4/gardener-operator-1.155.4.tgz
+    version: 1.155.4
+  - apiVersion: v2
     created: "2026-12-22T09:06:48.580174282Z"
     description: A Helm chart to deploy the Gardener Operator
     digest: c794f7aa3e0191f5bacf1e698bcc7f620ab162c1d23ec901f1939c17c9e8f316
@@ -27539,6 +27549,16 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/gardenlet-1.156.0/gardenlet-1.156.0.tgz
     version: 1.156.0
+  - apiVersion: v2
+    created: "2026-12-23T10:21:38.299003521Z"
+    description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
+    digest: 43112432fb3babd841bc436c6278bf83e5560bd8478b2b84c5cddcb94800da53
+    name: gardenlet
+    sources:
+    - https://github.com/gardener/gardener
+    urls:
+    - https://github.com/gardener-community/gardener-charts/releases/download/gardenlet-1.155.4/gardenlet-1.155.4.tgz
+    version: 1.155.4
   - apiVersion: v2
     created: "2026-12-22T09:06:48.834875212Z"
     description: A Helm chart to deploy the Gardenlet (primary "seed" agent)
@@ -48987,4 +49007,4 @@ entries:
     urls:
     - https://github.com/gardener-community/gardener-charts/releases/download/shoot-rsyslog-relp-0.1.0/shoot-rsyslog-relp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T22:08:46.369502533Z"
+generated: "2026-12-23T10:21:38.320631434Z"
